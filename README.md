@@ -17,7 +17,7 @@
 
 3. LFS 검사 성공 후 `DarkRuins_Bridge_Cinematic.uproject`를 UE 5.8로 엽니다. 최초 셰이더·캐시 생성에는 시간이 필요합니다.
 4. 맵 **`/Game/Main`**을 엽니다. 기본 시작 맵도 Main입니다.
-5. 콘텐츠 브라우저의 **`/Game/BridgeTransfer_20261017/Sequences/LS_WeaponShot02_Bridge`**를 열고 Sequencer의 **카메라 컷 잠금**을 켜서 재생합니다.
+5. 콘텐츠 브라우저의 **`/Game/mY/Sequence/LS_WeaponShot02_Bridge`**를 열고 Sequencer의 **카메라 컷 잠금**을 켜서 재생합니다.
 
 프로젝트에 선언된 플러그인은 Water, WaterExtras, AlembicImporter, CableComponent, PythonScriptPlugin, EditorScriptingUtilities, SequencerScripting, MovieRenderPipeline입니다. 의존성 검사에서 사용한 엔진 측 경로는 Engine, Script, Niagara, ACLPlugin, InterchangeAssets입니다. 해당 구성요소를 포함한 UE 5.8 설치가 필요합니다.
 
@@ -28,7 +28,7 @@ DarkRuins_Bridge_Cinematic.uproject
 Config/                 프로젝트 설정
 Content/
   Main.umap             시퀀스용 맵
-  BridgeTransfer_20261017/  주 시퀀스와 로컬 FX 재질·시스템
+  mY/Sequence/          주 시퀀스 LS_WeaponShot02_Bridge
   __ExternalActors__/   World Partition 액터 패키지
   __ExternalObjects__/  World Partition 외부 오브젝트
   mY/, Paragon*/, MS/, CustomAssets/, ...  필요한 원래 경로의 자산
